@@ -1,2 +1,23 @@
-# Headphones_17-04-24
-Learn step-by-step how to create a stunning Headphone Product Landing Page with HTML, CSS, and JavaScript!
+# Headphones One Page Website
+
+A modern and responsive one-page product landing website for showcasing premium headphones.
+
+## Features
+
+- Responsive Design
+- Modern UI/UX
+- Product Showcase
+- Smooth Scrolling
+- Interactive Sections
+- Mobile Friendly
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+## Author
+
+Muhamad Ahad
